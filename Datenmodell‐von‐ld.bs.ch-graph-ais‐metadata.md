@@ -8,7 +8,7 @@ Frei verfügbare Inhalte des Archivsystems scopeArchiv des Staatsarchivs Basel-S
 
 Präfix | Namespace IRI | Definition
 --- | --- | ---
-\- | <https://ld.bs.ch/> | Namensraum für referenzierte Entitäten des Staatsarchivs (Data URI)
+\- | <https://ld.bs.ch/ais/> | Namensraum für referenzierte Entitäten des Staatsarchivs (Data URI)
 `admin` | <http://schema.ld.admin.ch/> | Namensraum des Swiss Confederation Linked Data Schema
 `dcterms` | <http://purl.org/dc/terms/> | Namensraum für Dublin Core Terms
 `owl` | <http://www.w3.org/2002/07/owl#> | Namensraum für OWL
