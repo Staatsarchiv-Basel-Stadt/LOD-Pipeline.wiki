@@ -1,0 +1,12 @@
+## [Datenmodell](Datenmodell-von-ld.bs.ch)
+### [:Agent](Agent)
+### [:Date](Date)
+### [:Event](Event)
+### [:Identifier](Identifier)
+### [:Instantiation](Instantiation)
+### [:Place](Place)
+### [:Record](Record)
+### [:rico:RecordResourceExtent](RecordResourceExtent)
+### [:Rule](Rule)
+
+## [Beispielabfragen in SPARQL](Beispielabfragen-in-SPARQL)
