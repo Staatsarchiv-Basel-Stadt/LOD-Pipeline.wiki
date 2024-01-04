@@ -1,5 +1,7 @@
 Hier werden beispielhafte SPARQL-Abfragen dokumentiert (erst provisorische Notizen).
 
+**nicht anwendbar (04.01.2024)**
+
 ## Ablieferungen
 
 CONSTRUCT-Query, gibt Ablieferungen und damit verbundene Records aus
