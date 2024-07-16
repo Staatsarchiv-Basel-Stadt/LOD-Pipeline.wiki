@@ -1,11 +1,26 @@
 ### Schema der URI
 
 ```
-https://ld.bs.ch/Place/[id]
+https://ld.bs.ch/ais/Place/[id]
 ```
 
-**27.11.2023: Noch nicht umgesetzt**
 
 [Abfragebeispiel](https://ld.bs.ch/sparql/#query=PREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0APREFIX+rico%3A+%3Chttps%3A%2F%2Fwww.ica.org%2Fstandards%2FRiC%2Fontology%23%3E%0APREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E%0A%0ACONSTRUCT+%7B%3Fs+%3Fp+%3Fo%7D%0AWHERE+%7B+GRAPH+%3Chttps%3A%2F%2Fld.bs.ch%2Fgraph%2Fais-metadata%3E+%0A++++%7B%0A++++%3Fs+a++rico%3APlace+%3B%0A+++++++%3Fp+%3Fo+.%0A++++%7D%0A%7D%0ALIMIT+200&contentTypeConstruct=text%2Fturtle&contentTypeSelect=application%2Fsparql-results%2Bjson&endpoint=https%3A%2F%2Fld.bs.ch%2Fquery&requestMethod=POST&tabTitle=Query+2&headers=%7B%7D&outputFormat=rawResponse) (zeigt nicht alle dokumentierten Klassen und Eigenschaften)
 
-(Dokumentation folgt)
+# Klassen
+
+Klasse | Verwendung | Quelle
+--- | --- | ---
+`rico:Place` | für alle Einträge im Thesaurus "Ortsbegriffe" verwendet | Einträge aus dem Thesaurus "Ortsbegriffe"
+`skos:Concept` | Einträge aus dem Thesaurus "Ortsbegriffe" werden parallel in [SKOS](http://www.w3.org/2004/02/skos/core.html) modelliert | Einträge aus dem Thesaurus "Ortsbegriffe"
+
+# Eigenschaften
+
+property | Datentyp | Inhalt | Quelle 
+--- | --- | --- | --- 
+`rico:generalDescription` | Literal | Weiterführende Beschreibung des Orts | DE:BESCHREIBUNG
+`rico:isOrWasMainSubjectOf` | URI | Verweis auf beschriebenen `rico:Record` (inverse Beziehung zu `rico:hasOrHadMainSubject`) | DE:ID_NR
+`rico:name` | Literal | Name der Person, Körperschaft oder Familie | DE:PR_NAME / ISAAR(CPF): 5.1.2
+`skos:inScheme` | URI | Zugehörigkeit zum Thesaurustypen | -
+`skos:note` | Literal | Weiterführende Beschreibung der Person, Körperschaft oder Familie | DE:BESCHREIBUNG / ISAAR(CPF): 5.2
+`skos:prefLabel` | Literal | Name der Person, Körperschaft oder Familie | DE:PR_NAME / ISAAR(CPF): 5.1.2

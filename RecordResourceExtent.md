@@ -1,7 +1,7 @@
 ### Schema der URI
 
 ```
-https://ld.bs.ch/Record/[id]/Extent/[type-string]
+https://ld.bs.ch/ais/Record/[id]/Extent/[type-string]
 
 [type-string] = linear-meters / number-of-units / number-of-files / volume-of-data / extent-approximative
 ```
@@ -18,9 +18,8 @@ Klasse | Verwendung | Quelle
 
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
-`rico:isExtentOf` | URI | Verweis auf Record, dessen Umfang angegeben wird | DE:ID_NR
 `rico:hasExtentType` | URI | Gibt den Typ der Umfangsangabe an, gemäss [spezifischem Vokabular `stabs-ext`](https://ld.bs.ch/vocabularies/vocabularies/extentTypes) | ISAD(G): 
-`rico:quantity` | string (`xsd:decimal` oder `xsd:integer`) | Anzahl Laufmeter oder Datenvolumen (MB) | DE:LAUFMETER, DE:DATENVOLUMEN_MB, DE:ANZAHL_DATEIEN / ISAD(G):
-`rico:descriptiveNote` | string | Beschreibung der Instanz (Typ) | -
 `rico:hasUnitOfMeasurement` | URI | Masseinheit | immer `http://qudt.org/vocab/unit/M`
-`rico:rico:textualValue` | string | Geschätzter Umfang in Textform | DE:UMFANG_GESCHAETZT
+`rico:isExtentOf` | URI | Verweis auf Record, dessen Umfang angegeben wird | DE:ID_NR
+`rico:quantity` | Literal (`xsd:decimal` oder `xsd:integer`) | Anzahl Laufmeter oder Datenvolumen (MB) | DE:LAUFMETER, DE:DATENVOLUMEN_MB, DE:ANZAHL_DATEIEN / ISAD(G):
+`rico:rico:textualValue` | Literal | Geschätzter Umfang in Textform | DE:UMFANG_GESCHAETZT
