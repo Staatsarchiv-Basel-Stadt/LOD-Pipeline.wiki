@@ -11,7 +11,7 @@ https://ld.bs.ch/ais/Record/[id]/BibliographicResource
 Klasse | Verwendung | Quelle
 --- | --- | ---
 `dcterms:BibliographicResource`  | für sämtliche bibliografischen Angaben zu Verzeichnungseinheiten | Datenelemente "Veröffentlichungen" und "Literatur zum Bestand insgesamt"
-`rico:RecordSet` | für sämtliche bibliografischen Angaben zu Verzeichnungseinheiten | Datenelemente "Veröffentlichungen" und "Literatur zum Bestand 
+`rico:RecordSet` | für sämtliche bibliografischen Angaben zu Verzeichnungseinheiten | Datenelemente "Veröffentlichungen" und "Literatur zum Bestand insgesamt"
 
 # Eigenschaften
 
