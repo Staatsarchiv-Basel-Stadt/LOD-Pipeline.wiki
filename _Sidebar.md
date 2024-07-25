@@ -1,11 +1,12 @@
 ## [Datenmodell](Datenmodell-von-ld.bs.ch)
 ### [:Agent](Agent)
+### [:BibliographicResource](BibliographicResource)
 ### [:Date](Date)
 ### [:Event](Event)
 ### [:Identifier](Identifier)
 ### [:Instantiation](Instantiation)
 ### [:Place](Place)
-### [:Record](Record)
+### [:RecordResource, :RecordSet, :Record, :RecordHGB](Record)
 ### [:rico:RecordResourceExtent](RecordResourceExtent)
 ### [:Rule](Rule)
 
