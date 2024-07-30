@@ -18,12 +18,12 @@ Klasse | Verwendung | Quelle
 
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
-`rico:isAssociatedWithPlace` | URI | Verweis auf siehe auch-Eintrag | DE:ID_NR
 `rico:generalDescription` | Literal | Weiterführende Beschreibung des Orts | DE:BESCHREIBUNG
+`rico:isAssociatedWithPlace` | URI | Verweis auf siehe auch-Eintrag | DE:ID_NR
 `rico:isOrWasMainSubjectOf` | URI | Verweis auf beschriebenen `rico:Record` (inverse Beziehung zu `rico:hasOrHadMainSubject`) | DE:ID_NR
 `rico:name` | Literal | Name der Person, Körperschaft oder Familie | DE:PR_NAME / ISAAR(CPF): 5.1.2
+`skos:altLabel` | Literal | Name des Eintrags unter Rolle "benutzt für" | DE:PR_NAME
 `skos:inScheme` | URI | Zugehörigkeit zum Thesaurustypen | -
 `skos:note` | Literal | Weiterführende Beschreibung der Person, Körperschaft oder Familie | DE:BESCHREIBUNG / ISAAR(CPF): 5.2
 `skos:prefLabel` | Literal | Name der Person, Körperschaft oder Familie | DE:PR_NAME / ISAAR(CPF): 5.1.2
-`skos:altLabel` | Literal | Name des Eintrags unter Rolle "benutzt für" | DE:PR_NAME
 `skos:related` | URI | Verweis auf siehe auch-Eintrag | DE:ID_NR
