@@ -1,4 +1,4 @@
-### Schema der URI
+# Schema der URI
 ```
 https://ld.bs.ch/ais/Agent/[id]
 ```
