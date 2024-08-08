@@ -13,6 +13,7 @@ Präfix | Namespace IRI | Definition
 `admin` | <http://schema.ld.admin.ch/> | Namensraum des Swiss Confederation Linked Data Schema
 `dcterms` | <http://purl.org/dc/terms/> | Namensraum für Dublin Core Terms
 `owl` | <http://www.w3.org/2002/07/owl#> | Namensraum für OWL
+`rdfs` | <http://www.w3.org/2000/01/rdf-schema#> | Namensraum für RDF Schema
 `ric-dft`	| <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#> |	ICA RiC Documentary Form Types vocabulary namespace
 `ric-rst` | <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#> | ICA Record Set Types vocabulary namespace
 `rico` | <https://www.ica.org/standards/RiC/ontology#> | Namensraum der Ontologie Records in Context

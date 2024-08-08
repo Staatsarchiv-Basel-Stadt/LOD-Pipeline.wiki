@@ -20,7 +20,8 @@ Klasse | Verwendung | Quelle
 
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
-`dcterms:isReferencedBy` | URL | Eintrag im öffentlichen Archivkatalog | -
+`dcterms:isReferencedBy` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
+`rdfs:seeAlso` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rico:conditionsOfAccess` | Literal | Zugangsbestimmungen | DE:ZUGANGSBESTIMMUNGEN
 `rico:conditionsOfUse` | Literal | Benutzungsbedingungen | DE:ZUGAENGLICHKEIT_NM
 `rico:generalDescription` | Literal | Anmerkungen | DE:ANMERKUNGEN
