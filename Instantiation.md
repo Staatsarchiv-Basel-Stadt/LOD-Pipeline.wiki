@@ -22,5 +22,5 @@ property | Datentyp | Inhalt | Quelle
 `rico:hasRepresentationType` | URI | noch undefiniert, kann mit ["RDA Media Types"](https://www.rdaregistry.info/termList/RDAMediaType/) spezifiziert werden | -
 `rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
 `rico:isInstantiationOf` | URI | Bezug zu entsprechenden `rico:RecordResource` | -
-`rico:physicalCharacteristics` | Literal | Beschreibung von bemerkenswerten Eigenschaften (Träger, Technik) | DE:PHYSISCHE_BESCHAFFENHEIT / ISAD(G): 3.4.3
+`rico:physicalCharacteristicsNote` | Literal | Beschreibung von bemerkenswerten Eigenschaften (Träger, Technik) | DE:PHYSISCHE_BESCHAFFENHEIT / ISAD(G): 3.4.3
 `rico:title` | Literal | Titel | DE:TITEL / ISAD(G): 3.1.2
