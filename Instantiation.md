@@ -20,9 +20,11 @@ Klasse | Verwendung | Quelle
 
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
-`rico:hasCarrierType` | URI | noch undefiniert, kann mit ["RDA Carrier Types"](https://www.rdaregistry.info/termList/RDACarrierType/) spezifiziert werden  | -
+`rico:hasCarrierType` | URI | mit ["RDA Carrier Types" (`rdact`)](https://www.rdaregistry.info/termList/RDACarrierType/) zu spezifizieren. Für Online-Ressourcen verwende `rdact:1018`  | -
 `rico:hasRepresentationType` | URI | noch undefiniert, kann mit ["RDA Media Types"](https://www.rdaregistry.info/termList/RDAMediaType/) spezifiziert werden | -
-`rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
-`rico:isInstantiationOf` | URI | Bezug zu entsprechenden `rico:RecordResource` | -
-`rico:physicalCharacteristics` | Literal | Beschreibung von bemerkenswerten Eigenschaften (Träger, Technik) | DE:PHYSISCHE_BESCHAFFENHEIT / ISAD(G): 3.4.3
+`rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1 (oder eigens kreierter Identifier)
+`rico:isOrWasInstantiationOf` | URI | Bezug zu entsprechenden `rico:RecordResource` (falls Sub-Properties nicht verwendet werden) | -
+`isOrWasDigitalInstantiationOf` | URI | für digitale Instantiationen Bezug zur entsprechenden `rico:RecordResource` | -
+`isOrWasAnalogueInstantiationOf` | URI | für analoge Instantiationen Bezug zur entsprechenden `rico:RecordResource` | -
+`rico:physicalCharacteristicsNote` | Literal | Beschreibung von bemerkenswerten Eigenschaften (Träger, Technik) | DE:PHYSISCHE_BESCHAFFENHEIT / ISAD(G): 3.4.3
 `rico:title` | Literal | Titel | DE:TITEL / ISAD(G): 3.1.2
