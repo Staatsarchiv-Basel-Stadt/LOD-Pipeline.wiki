@@ -31,7 +31,7 @@ property | Datentyp | Inhalt | Quelle
 `rico:history` | Literal | Geschichte (des Bestands, Archivs, der Provenienzstelle, etc.) | DE:ARCHIVGESCHICHTE, DE:VERWALTUNGSGESCHICHTE_BIOGRAFI / ISAD(G): 3.2.2, 3.2.3
 `rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
 `rico:isAssociatedWithDate` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
-`rico:isIncludedInTransitive` | URI | Verweis auf umfassenden bzw. diesen enthaltenden `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
+`rico:isDirectlyIncludedIn ` | URI | Verweis auf direkt enthaltendens `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
 `rico:scopeAndContent` | Literal | Hauptinhalt und hervorzuhebender Inhalt | DE:DARIN, DE:ENTHAELT / ISAD(G): 3.3.1
 `rico:title` | Literal | Titel | DE:TITEL / ISAD(G): 3.1.2
 `rico:type` | Literal | Inhaltsart (Archivalienart) | DE:ARCHIVALIENART / ISAD(G): 3.1.5, 3.3.5 (?)
