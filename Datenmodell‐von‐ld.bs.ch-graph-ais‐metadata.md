@@ -38,7 +38,7 @@ Konzept | Klassen | Bemerkungen
 [:Event](Event) | `rico:Activity` | nicht implementiert (07/2024)
 [:Identifier](Identifier) | `rico:Identifier` | -
 [:Instantiation](Instantiation) | `rico:Instantiation` | im Aufbau (12/2024)
-[:Object](Files & Objects) | `premis:File`, `premis:StorageLocation`
+[:Object](Files-and-Objects) | `premis:File`, `premis:StorageLocation`
 [:Place](Place) | `rico:Place` und `skos:Concept` | -
 [:Record](Record) | `rico:RecordResource` mit den Subklassen `rico:RecordSet` und `rico:Record` | -
 [:rico:RecordResourceExtent](RecordResourceExtent) | `rico:RecordResourceExtent` mit lokal verwendeten `stabs-ext` | -

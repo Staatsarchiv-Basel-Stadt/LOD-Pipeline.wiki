@@ -5,7 +5,7 @@
 ### [:Event](Event)
 ### [:Identifier](Identifier)
 ### [:Instantiation](Instantiation)
-### [:Object](Files & Objects)
+### [:Object](Files-and-Objects)
 ### [:Place](Place)
 ### [:RecordResource, :RecordSet, :Record, :RecordHGB](Record)
 ### [:rico:RecordResourceExtent](RecordResourceExtent)
