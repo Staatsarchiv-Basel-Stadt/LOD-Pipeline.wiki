@@ -21,12 +21,12 @@ Präfix | Namespace IRI | Definition
 `rico` | <https://www.ica.org/standards/RiC/ontology#> | Namensraum der Ontologie Records in Context
 `schema` | <http://schema.org/> | Namensraum für schema.org
 `skos` | <http://www.w3.org/2004/02/skos/core#> | Namensraum für SKOS
-`stabs-act` | <https://ld.bs.ch/vocabularies/activityTypes> | Namensraum für lokal verwendete Aktivitätstypen (aktuell nur `stabs-act:Ablieferung`)
-`stabs-ext` | <https://ld.bs.ch/vocabularies/extentTypes> | Namensraum für lokal verwendete Umfangsangaben
-`stabs-idt` | https://ld.bs.ch/vocabularies/identifierTypes> | Namensraum für lokal verwendete Typen von Identifikatoren (v.a. Signaturtypen)
+`stabs-act` | <https://ld.bs.ch/vocabularies/activityTypes/> | Namensraum für lokal verwendete Aktivitätstypen (aktuell nur `stabs-act:Ablieferung`)
+`stabs-ext` | <https://ld.bs.ch/vocabularies/extentTypes/> | Namensraum für lokal verwendete Umfangsangaben
+`stabs-idt` | https://ld.bs.ch/vocabularies/identifierTypes/> | Namensraum für lokal verwendete Typen von Identifikatoren (v.a. Signaturtypen)
 `stabs-rico` | <https://ld.bs.ch/ontologies/StABS-RiC/> | Namensraum für lokale Erweiterung von Records in Context
-`stabs-rst` | <https://ld.bs.ch/vocabularies/recordSetTypes> | Namensraum für lokal verwendete Record Set Types
-`stabs-tht` | <https://ld.bs.ch/vocabularies/thesaurusTypes> | Namensraum für lokal verwendete Thesauri-Typen
+`stabs-rst` | <https://ld.bs.ch/vocabularies/recordSetTypes/> | Namensraum für lokal verwendete Record Set Types
+`stabs-tht` | <https://ld.bs.ch/vocabularies/thesaurusTypes/> | Namensraum für lokal verwendete Thesauri-Typen
 `xsd` | <http://www.w3.org/2001/XMLSchema#> | XML Schema namespace
 
 # Verwendete Konzepte
