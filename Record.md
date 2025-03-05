@@ -20,7 +20,6 @@ Klasse | Verwendung | Quelle
 
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
-`dcterms:isReferencedBy` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rdfs:seeAlso` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rico:conditionsOfAccess` | Literal | Zugangsbestimmungen | DE:ZUGANGSBESTIMMUNGEN
 `rico:conditionsOfUse` | Literal | Benutzungsbedingungen | DE:ZUGAENGLICHKEIT_NM
@@ -37,7 +36,8 @@ property | Datentyp | Inhalt | Quelle
 `rico:type` | Literal | Inhaltsart (Archivalienart) | DE:ARCHIVALIENART / ISAD(G): 3.1.5, 3.3.5 (?)
 `stabs-rico:houseNameBS` | Literal | Hausname Basel-Stadt | DE:HAUSNAME_BS
 `stabs-rico:oldHousenumber` | Literal | Alte Hausnummer | DE:ALTE_HAUSNUMMER
-`stabs-rico:owner1862` | Literal | Eigentümer 1862 | DE:
+`stabs-rico:owner1862` | Literal | Eigentümer 1862 | DE:EIGENTÜMER_1862
+`stabs-rico:person` | Literal | Personen mit direktem Bezug zu einer Verzeichnungseinheit | DE:PERSON
 ~~`rico:hasInstantiation`~~ | ~~URI~~ | ~~Bezug zur Instanz von `rico:Instantiation`, falls vorhanden~~ | -
 ~~`rico:hasProvenance`~~ | ~~Literal~~ | ~~Bezeichnung der Provenienzstelle~~ | ~~DE:AKTENBILDNER_PROVENIENZ_TEXT / ISAD(G): 3.2.1~~
 ~~`rico:resultsOrResultedFrom`~~ | ~~URI~~ | ~~Beziehung zur Ablieferung (`:Event`)~~ | -
