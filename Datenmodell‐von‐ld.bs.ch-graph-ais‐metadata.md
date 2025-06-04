@@ -1,6 +1,6 @@
 # Grundlagen
 
-Frei verfügbare Inhalte des Archivsystems scopeArchiv des Staatsarchivs Basel-Stadt werden in ein RDF-basiertes Datenmodell konvertiert. Die darin publizierten Ressourcen sind unter <https://ld.bs.ch/> referenziert und bilden einen Named Graph (`https://ld.bs.ch/graph/ais-metadata`). Das Datenmodell basiert primär auf der archivspezifischen Ontologie [Records in Context](https://www.ica.org/standards/RiC/ontology) des International Council on Archives. Hier werden dokumentiert:
+Frei verfügbare Inhalte des Archivsystems scopeArchiv des Staatsarchivs Basel-Stadt werden in ein RDF-basiertes Datenmodell konvertiert. Die darin publizierten Ressourcen sind unter <https://ld.bs.ch/> referenziert und bilden einen Named Graph (`https://ld.bs.ch/graph/ais-metadata`). Das Datenmodell basiert primär auf der archivspezifischen Ontologie [Records in Context v1.1](https://www.ica.org/standards/RiC/ontology) des International Council on Archives. Hier werden dokumentiert:
 
 * Die wichtigsten Klassen
 * Die jeweiligen Eigenschaften (properties)
@@ -48,4 +48,4 @@ Konzept | Klassen | Bemerkungen
 
 * [Beschreibung des Datensates im kantonalen Datenportal (data.bs.ch)](https://data.bs.ch/explore/dataset/100177/information/)
 * [Beschreibung des Datensatzes und SPARQL-Services](https://ld.bs.ch/set/archival-catalog)
-* [International Council on Archives Records in Contexts Ontology (ICA RiC-O) version 1.0.1](https://www.ica.org/standards/RiC/RiC-O_1-0-1.html)
+* [International Council on Archives Records in Contexts Ontology (ICA RiC-O) version 1.1](https://www.ica.org/standards/RiC/RiC-O_1-1.html)

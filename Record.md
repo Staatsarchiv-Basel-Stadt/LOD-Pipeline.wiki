@@ -23,13 +23,13 @@ property | Datentyp | Inhalt | Quelle
 `rdfs:seeAlso` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rico:conditionsOfAccess` | Literal | Zugangsbestimmungen | DE:ZUGANGSBESTIMMUNGEN
 `rico:conditionsOfUse` | Literal | Benutzungsbedingungen | DE:ZUGAENGLICHKEIT_NM
-`rico:generalDescription` | Literal | Anmerkungen | DE:ANMERKUNGEN
+`rico:note` | Literal | Anmerkungen | DE:ANMERKUNGEN
 `rico:hasOrHadMainSubject` | URI | Thematische Beziehung zu `:Place` oder `Agent` | -
 `rico:isOrWasSubjectOf` | URI | Record ist Thema von [bibliografischen Ressourcen](BibliographicResource) | -
 `rico:hasRecordSetType` | URI | Verweis auf lokal verwendete Record Set-Typen (`stabs-rst`), entspricht den Verzeichnungsstufen des Staatsarchivs | DE:STUFE / ISAD(G): 3.1.4
 `rico:history` | Literal | Geschichte (des Bestands, Archivs, der Provenienzstelle, etc.) | DE:ARCHIVGESCHICHTE, DE:VERWALTUNGSGESCHICHTE_BIOGRAFI / ISAD(G): 3.2.2, 3.2.3
 `rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
-`rico:isAssociatedWithDate` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
+`rico:hasOrHadAllMembersWithAccumulationDate ` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
 `rico:isAssociatedWithRule` | URI | Verweis auf Regel (`rico:Rule`) | -
 `rico:isDirectlyIncludedIn ` | URI | Verweis auf direkt enthaltendens `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
 `rico:scopeAndContent` | Literal | Hauptinhalt und hervorzuhebender Inhalt | DE:DARIN, DE:ENTHAELT / ISAD(G): 3.3.1

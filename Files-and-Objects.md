@@ -1,6 +1,6 @@
 # Erklärung der Konzepte
 
-
+**in Arbeit (Juni 2025)**
 
 # Schema der URI
 

@@ -17,5 +17,5 @@ Klasse | Verwendung | Quelle
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
 `rico:expressedDate` | Literal | Datumswert | DE:ENTSTEHUNGSZEITRAUM
-`rico:isDateAssociatedWith ` | URI | Verweis zum zugehörigen Record | DE:ID_NR
+`rico:isOrWasAccumulationDateOfAllMembersOf  ` | URI | Verweis zum zugehörigen Record | DE:ID_NR
 `rico:normalizedDateValue` | Literal | Datumswert | DE:ENTSTEHUNGSZEITRAUM

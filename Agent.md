@@ -18,7 +18,7 @@ Die Verwendung der Subklassen von `rico:Agent` (`rico:CorporateBody`, `rico:Fami
 
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
-`rico:generalDescription` | Literal | Weiterführende Beschreibung der Person, Körperschaft oder Familie | DE:BESCHREIBUNG / ISAAR(CPF): 5.2
+`rico:note` | Literal | Weiterführende Beschreibung der Person, Körperschaft oder Familie | DE:BESCHREIBUNG / ISAAR(CPF): 5.2
 `rico:hasOrHadLocation` | Literal | Ort der Provenienzstelle | DE:ORT / ISAAR(CPF): 5.2.3
 `rico:history` | Literal | Geschichte der Provenienzstelle | DE:GESCHICHTE / ISAAR(CPF): 5.2.2
 `rico:isAgentAssociatedWithAgent` | URI | Verweis auf siehe auch-Eintrag | DE:ID_NR
