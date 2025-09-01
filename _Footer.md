@@ -1,1 +1,1 @@
-*** Dokumentation von [<ld.bs.ch>](https://ld.bs.ch), bereitgestellt durch das [Staatsarchiv Basel-Stadt](https://www.staatsarchiv.bs.ch/) ***
+*** Dokumentation AIS-Metadaten auf [<ld.bs.ch>](https://ld.bs.ch), bereitgestellt durch das [Staatsarchiv Basel-Stadt](https://www.bs.ch/staatsarchiv) ***
