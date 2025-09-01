@@ -23,22 +23,26 @@ property | Datentyp | Inhalt | Quelle
 `rdfs:seeAlso` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rico:conditionsOfAccess` | Literal | Zugangsbestimmungen | DE:ZUGANGSBESTIMMUNGEN
 `rico:conditionsOfUse` | Literal | Benutzungsbedingungen | DE:ZUGAENGLICHKEIT_NM
-`rico:note` | Literal | Anmerkungen | DE:ANMERKUNGEN
+`rico:hasOrHadAllMembersWithAccumulationDate ` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
 `rico:hasOrHadMainSubject` | URI | Thematische Beziehung zu `:Place` oder `Agent` | -
-`rico:isOrWasSubjectOf` | URI | Record ist Thema von [bibliografischen Ressourcen](BibliographicResource) | -
 `rico:hasRecordSetType` | URI | Verweis auf lokal verwendete Record Set-Typen (`stabs-rst`), entspricht den Verzeichnungsstufen des Staatsarchivs | DE:STUFE / ISAD(G): 3.1.4
 `rico:history` | Literal | Geschichte (des Bestands, Archivs, der Provenienzstelle, etc.) | DE:ARCHIVGESCHICHTE, DE:VERWALTUNGSGESCHICHTE_BIOGRAFI / ISAD(G): 3.2.2, 3.2.3
 `rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
-`rico:hasOrHadAllMembersWithAccumulationDate ` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
 `rico:isAssociatedWithRule` | URI | Verweis auf Regel (`rico:Rule`) | -
 `rico:isDirectlyIncludedIn ` | URI | Verweis auf direkt enthaltendens `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
-`rico:scopeAndContent` | Literal | Hauptinhalt und hervorzuhebender Inhalt | DE:DARIN, DE:ENTHAELT / ISAD(G): 3.3.1
+`rico:isOrWasSubjectOf` | URI | Record ist Thema von [bibliografischen Ressourcen](BibliographicResource) | -
+`rico:note` | Literal | Anmerkungen | DE:ANMERKUNGEN
+`rico:scopeAndContent` | Literal | Hauptinhalt und hervorzuhebender Inhalt | DE:DARIN, DE:ENTHAELT, DE:INHALT / ISAD(G): 3.3.1
 `rico:title` | Literal | Titel | DE:TITEL / ISAD(G): 3.1.2
 `rico:type` | Literal | Inhaltsart (Archivalienart) | DE:ARCHIVALIENART / ISAD(G): 3.1.5, 3.3.5 (?)
+`stabs-rico:contains` | Literal | Inhaltsbeschreibung bei allgemein gehaltenem Titel | DE:ENTHAELT / ISAD(G): 3.3.1
+`stabs-rico:content` | Literal | Kurze Beschreibung des Inhalts von Bildern, Plänen und AV-Medien  | DE:INHALT / ISAD(G): 3.3.1
 `stabs-rico:houseNameBS` | Literal | Hausname Basel-Stadt | DE:HAUSNAME_BS
+`stabs-rico:includes` | Literal | Inhalte, die aufgrund des Titels nicht in dieser VE erwartet werden können | DE:DARIN / ISAD(G): 3.3.1
 `stabs-rico:oldHousenumber` | Literal | Alte Hausnummer | DE:ALTE_HAUSNUMMER
 `stabs-rico:owner1862` | Literal | Eigentümer 1862 | DE:EIGENTÜMER_1862
 `stabs-rico:person` | Literal | Personen mit direktem Bezug zu einer Verzeichnungseinheit | DE:PERSON
+
 ~~`rico:hasInstantiation`~~ | ~~URI~~ | ~~Bezug zur Instanz von `rico:Instantiation`, falls vorhanden~~ | -
 ~~`rico:hasProvenance`~~ | ~~Literal~~ | ~~Bezeichnung der Provenienzstelle~~ | ~~DE:AKTENBILDNER_PROVENIENZ_TEXT / ISAD(G): 3.2.1~~
 ~~`rico:resultsOrResultedFrom`~~ | ~~URI~~ | ~~Beziehung zur Ablieferung (`:Event`)~~ | -
