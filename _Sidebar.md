@@ -1,4 +1,4 @@
-## [Datenmodell](Datenmodell-AIS-Metadaten)
+## [Konzepte](Home)
 ### [:Agent](Agent)
 ### [:BibliographicResource](BibliographicResource)
 ### [:Date](Date)
