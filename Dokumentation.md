@@ -1,4 +1,3 @@
-# Weitere Dokumentation
 
 * [Beschreibung des Datensates im kantonalen Datenportal (data.bs.ch)](https://data.bs.ch/explore/dataset/100177/information/)
 * [Beschreibung des Datensatzes und SPARQL-Services](https://ld.bs.ch/set/archival-catalog)

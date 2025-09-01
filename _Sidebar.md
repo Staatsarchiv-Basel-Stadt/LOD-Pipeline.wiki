@@ -1,5 +1,5 @@
 ## [Grundlagen](Home)
-## [Konzepte]
+## Konzepte
 ### [:Agent](Agent)
 ### [:BibliographicResource](BibliographicResource)
 ### [:Date](Date)
@@ -14,4 +14,4 @@
 
 ## [Beispielabfragen in SPARQL](Beispielabfragen-in-SPARQL)
 
-## [Weitere Dokumentationen](Dokumentation)
+## [Dokumentation](Dokumentation)
