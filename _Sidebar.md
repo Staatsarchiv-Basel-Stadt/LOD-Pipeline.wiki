@@ -1,4 +1,4 @@
-## [Datenmodell](Datenmodell-von-ld.bs.ch)
+## [Datenmodell](Datenmodell-AIS-Metadaten)
 ### [:Agent](Agent)
 ### [:BibliographicResource](BibliographicResource)
 ### [:Date](Date)
