@@ -19,7 +19,7 @@ property | Datentyp | Inhalt | Quelle
 --- | --- | --- | --- 
 `rico:agentOrActivityIsTargetOfProvenanceRelation` | Literal | Name der aktenbildenden Stelle | DE:AKTENBILDENDE_STELLE
 `rico:date` | Literal | Laufzeit der abgelieferten Akten | DE:ZEITRAUM_PERIODE
-`rico:hasActivityType ` | URI | Gemäss lokalen Aktivitätstypen, immer `stabs-act:Ablieferung` | -
+`rico:hasActivityType` | URI | Gemäss lokalen Aktivitätstypen, immer `stabs-act:Ablieferung` | -
 `rico:identifier` | Literal | Identifier der Ablieferung | DE:ID_NR
-`rico:name ` | Literal | Ablieferungsnummer bestehend aus Jahr und Laufnummer | DE:JAHR_LAUF_NR
+`rico:name` | Literal | Ablieferungsnummer bestehend aus Jahr und Laufnummer | DE:JAHR_LAUF_NR
 `rico:type` | Literal | Typologisierung der Ablieferungen gemäss interner Regeln | DE:TYP, DE:SUBTYP

@@ -25,7 +25,7 @@ property | Datentyp | Inhalt | Quelle
 `rico:isOrganicOrFunctionalProvenanceOf` | URI | Verweis auf verbundene RecordResource (Auftraggeber) | DE:ID_NR
 `rico:isOrWasMainSubjectOf` | URI | Verweis auf beschriebenen `rico:Record` (inverse Beziehung zu `rico:hasOrHadMainSubject`) | DE:ID_NR
 `rico:isOrWasPartOf` | Literal | Zugehörigkeit der Provenienzstelle (Departement, Firma, etc.) | DE:ORGANISATIONSZUGEHOERIGKEIT / ISAAR(CPF): 5.3
-`rico:isProvenanceOf ` | URI | Provenienzbeziehung der [Records](Record) | ISAAR(CPF): 6
+`rico:isProvenanceOf` | URI | Provenienzbeziehung der [Records](Record) | ISAAR(CPF): 6
 `rico:name` | Literal | Name der Person, Körperschaft oder Familie | DE:PR_NAME / ISAAR(CPF): 5.1.2
 `skos:altLabel` | Literal | Name des Eintrags unter Rolle "benutzt für" | DE:PR_NAME
 `skos:inScheme` | URI | Zugehörigkeit zum Thesaurustypen | -

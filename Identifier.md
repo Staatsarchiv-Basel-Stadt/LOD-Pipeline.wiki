@@ -23,5 +23,5 @@ Klasse | Verwendung | Quelle
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
 `rico:hasIdentifierType` | URI | Verweis auf lokal verwendete spezielle Signaturtypen (`stabs-idt`), enstprechen den verwendeten Datenelementen | -
-`rico:isOrWasIdentifierOf ` | URI | Verweis zum zugehörigen Record | DE:ID_NR
+`rico:isOrWasIdentifierOf` | URI | Verweis zum zugehörigen Record | DE:ID_NR
 `rico:textualValue` | Literal | Signatur | DE:ALTE_SIGNATUREN, DE:FRUEHERE_SIGNATUR, DE:FRUEHERE_STABS_SIGNATUR

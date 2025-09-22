@@ -29,7 +29,7 @@ property | Datentyp | Inhalt | Quelle
 `rico:history` | Literal | Geschichte (des Bestands, Archivs, der Provenienzstelle, etc.) | DE:ARCHIVGESCHICHTE, DE:VERWALTUNGSGESCHICHTE_BIOGRAFI / ISAD(G): 3.2.2, 3.2.3
 `rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
 `rico:isAssociatedWithRule` | URI | Verweis auf Regel (`rico:Rule`) | -
-`rico:isDirectlyIncludedIn ` | URI | Verweis auf direkt enthaltendens `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
+`rico:isDirectlyIncludedIn` | URI | Verweis auf direkt enthaltendens `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
 `rico:isOrWasSubjectOf` | URI | Record ist Thema von [bibliografischen Ressourcen](BibliographicResource) | -
 `rico:note` | Literal | Anmerkungen | DE:ANMERKUNGEN
 `rico:title` | Literal | Titel | DE:TITEL / ISAD(G): 3.1.2
