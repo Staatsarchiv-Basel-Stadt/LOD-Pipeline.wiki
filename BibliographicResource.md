@@ -26,4 +26,4 @@ property | Datentyp | Inhalt | Quelle
 
 # Bemerkungen
 
-Literal enthält sämtliche bibliografische Angaben einer Verzeichnungseinheit, inkl. Zeilenumbrüche und Überschriften. Publikationen sind nicht getrennt modelliert.
+Der Literal enthält sämtliche bibliografische Angaben einer Verzeichnungseinheit, inkl. Zeilenumbrüche und Überschriften. Publikationen sind nicht getrennt aufgeführt.

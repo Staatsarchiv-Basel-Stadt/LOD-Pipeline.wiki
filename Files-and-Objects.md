@@ -1,7 +1,5 @@
 # Erklärung der Konzepte
 
-**in Arbeit (Juni 2025)**
-
 # Schema der URI
 
 ```
@@ -22,4 +20,8 @@ Klasse | Verwendung | Quelle
 
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
-`premis:storedAt` | URI | - | -
+`premis:storedAt` | URI | Verweis auf die Instanz der jeweiligen `premis:StorageLocation` | -
+`relSubType:isp` | URI | "A relationship in which the object is contained in the related object when these are the same object category." | -
+`rdfs:seeAlso` | URI | Link auf den Web-Viewer für digitale Objekte | -
+`premis:medium` | URI | `contentLocationType.URI`. Angabe der Art der Speicherung | -
+`rdf:value` | URI | Pfad zum Objekt im S3-Speicher | -

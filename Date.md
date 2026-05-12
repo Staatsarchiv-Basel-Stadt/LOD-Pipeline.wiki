@@ -18,4 +18,4 @@ property | Datentyp | Inhalt | Quelle
 --- | --- | --- | --- 
 `rico:expressedDate` | Literal | Datumswert | DE:ENTSTEHUNGSZEITRAUM
 `rico:isDateAssociatedWith` | URI | Verweis zum zugehörigen Record | DE:ID_NR
-`rico:normalizedDateValue` | Literal | Datumswert | DE:ENTSTEHUNGSZEITRAUM
+`rico:normalizedDateValue` | Literal | Datumswert (nicht korrekt normalisiert!) | DE:ENTSTEHUNGSZEITRAUM

@@ -41,6 +41,7 @@ property | Datentyp | Inhalt | Quelle
 `stabs-rico:oldHousenumber` | Literal | Alte Hausnummer | DE:ALTE_HAUSNUMMER
 `stabs-rico:owner1862` | Literal | Eigentümer 1862 | DE:EIGENTÜMER_1862
 `stabs-rico:person` | Literal | Personen mit direktem Bezug zu einer Verzeichnungseinheit | DE:PERSON
+`stabs-rico:ort` | Literal | Orte mit direktem Bezug zu einer Verzeichnungseinheit | DE:ORT
 
 ~~`rico:hasInstantiation`~~ | ~~URI~~ | ~~Bezug zur Instanz von `rico:Instantiation`, falls vorhanden~~ | -
 ~~`rico:hasProvenance`~~ | ~~Literal~~ | ~~Bezeichnung der Provenienzstelle~~ | ~~DE:AKTENBILDNER_PROVENIENZ_TEXT / ISAD(G): 3.2.1~~

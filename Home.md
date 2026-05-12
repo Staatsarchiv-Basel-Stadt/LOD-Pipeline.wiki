@@ -7,15 +7,17 @@ Frei verfügbare Inhalte des Archivsystems scopeArchiv des Staatsarchivs Basel-S
 * Die Datenelemente des Quellsystems scopeArchiv
 * Wo möglich, einen Verweis auf die Herkunft im Standard ISAD(G) und ISAAR(CPF)
 
-# Verwendete Ontologien
+# Verwendete Ontologien und Vokabulare
 
 Präfix | Namespace IRI | Definition
 --- | --- | ---
 \- | <https://ld.bs.ch/ais/> | Namensraum für referenzierte Entitäten aus dem Archivinformationssystem des Staatsarchivs (Data URI)
 `admin` | <http://schema.ld.admin.ch/> | Namensraum des Swiss Confederation Linked Data Schema
+`contentLocationType` | <http://id.loc.gov/vocabulary/preservation/contentLocationType> | Informationen über Ort und Art der Speicherung oder Aufbewahrung von digitalen und analogen Objekten
 `dcterms` | <http://purl.org/dc/terms/> | Namensraum für Dublin Core Terms
 `owl` | <http://www.w3.org/2002/07/owl#> | Namensraum für OWL
 `rdfs` | <http://www.w3.org/2000/01/rdf-schema#> | Namensraum für RDF Schema
+`relSubType` | <http://id.loc.gov/vocabulary/preservation/relationshipSubType/> | Definition von Beziehungen zwischen digitalen Objekten
 `ric-dft`	| <https://www.ica.org/standards/RiC/vocabularies/documentaryFormTypes#> |	ICA RiC Documentary Form Types vocabulary namespace
 `ric-rst` | <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#> | ICA Record Set Types vocabulary namespace
 `rico` | <https://www.ica.org/standards/RiC/ontology#> | Namensraum der Ontologie Records in Context
@@ -28,6 +30,8 @@ Präfix | Namespace IRI | Definition
 `stabs-rst` | <https://ld.bs.ch/vocabularies/recordSetTypes/> | Namensraum für lokal verwendete Record Set Types
 `stabs-tht` | <https://ld.bs.ch/vocabularies/thesaurusTypes/> | Namensraum für lokal verwendete Thesauri-Typen
 `xsd` | <http://www.w3.org/2001/XMLSchema#> | XML Schema namespace
+`ebucore` | <http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#> | Metadaten zur Beschreibung von audiovisuellen Medien
+`ebucoreplus` | <http://www.ebu.ch/metadata/ontologies/ebucoreplus#> | Metadaten zur Beschreibung von audiovisuellen Medien
 
 # Verwendete Konzepte
 

@@ -23,7 +23,7 @@ property | Datentyp | Inhalt | Quelle
 `rico:history` | Literal | Geschichte der Provenienzstelle | DE:GESCHICHTE / ISAAR(CPF): 5.2.2
 `rico:isAgentAssociatedWithAgent` | URI | Verweis auf siehe auch-Eintrag | DE:ID_NR
 `rico:isOrganicOrFunctionalProvenanceOf` | URI | Verweis auf verbundene RecordResource (Auftraggeber) | DE:ID_NR
-`rico:isOrWasMainSubjectOf` | URI | Verweis auf beschriebenen `rico:Record` (inverse Beziehung zu `rico:hasOrHadMainSubject`) | DE:ID_NR
+`rico:isOrWasMainSubjectOf` | URI | Verweis auf beschriebene `rico:RecordResource` (inverse Beziehung zu `rico:hasOrHadMainSubject`) | DE:ID_NR
 `rico:isOrWasPartOf` | Literal | Zugehörigkeit der Provenienzstelle (Departement, Firma, etc.) | DE:ORGANISATIONSZUGEHOERIGKEIT / ISAAR(CPF): 5.3
 `rico:isProvenanceOf` | URI | Provenienzbeziehung der [Records](Record) | ISAAR(CPF): 6
 `rico:name` | Literal | Name der Person, Körperschaft oder Familie | DE:PR_NAME / ISAAR(CPF): 5.1.2
