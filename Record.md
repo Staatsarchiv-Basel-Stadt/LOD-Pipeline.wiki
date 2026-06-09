@@ -23,11 +23,14 @@ property | Datentyp | Inhalt | Quelle
 `rdfs:seeAlso` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rico:conditionsOfAccess` | Literal | Zugangsbestimmungen | DE:ZUGANGSBESTIMMUNGEN
 `rico:conditionsOfUse` | Literal | Benutzungsbedingungen | DE:ZUGAENGLICHKEIT_NM
-`rico:isAssociatedWithDate` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
+`rico:date` | Literal | Entstehungszeitraum | ISAD(G): 3.1.3
+`rico:hasBeginningDate` | Literal (`xsd:date`) | Beginn Entstehung | ISAD(G): 3.1.3
+`rico:hasEndDate` | Literal (`xsd:date`) | Ende Entstehung | ISAD(G): 3.1.3
 `rico:hasOrHadMainSubject` | URI | Thematische Beziehung zu `:Place` oder `Agent` | -
 `rico:hasRecordSetType` | URI | Verweis auf lokal verwendete Record Set-Typen (`stabs-rst`), entspricht den Verzeichnungsstufen des Staatsarchivs | DE:STUFE / ISAD(G): 3.1.4
 `rico:history` | Literal | Geschichte (des Bestands, Archivs, der Provenienzstelle, etc.) | DE:ARCHIVGESCHICHTE, DE:VERWALTUNGSGESCHICHTE_BIOGRAFI / ISAD(G): 3.2.2, 3.2.3
 `rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
+`rico:isAssociatedWithDate` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
 `rico:isAssociatedWithRule` | URI | Verweis auf Regel (`rico:Rule`) | -
 `rico:isDirectlyIncludedIn` | URI | Verweis auf direkt enthaltendens `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
 `rico:isOrWasSubjectOf` | URI | Record ist Thema von [bibliografischen Ressourcen](BibliographicResource) | -
@@ -39,9 +42,9 @@ property | Datentyp | Inhalt | Quelle
 `stabs-rico:houseNameBS` | Literal | Hausname Basel-Stadt | DE:HAUSNAME_BS
 `stabs-rico:includes` | Literal | Inhalte, die aufgrund des Titels nicht in dieser VE erwartet werden können | DE:DARIN / ISAD(G): 3.3.1
 `stabs-rico:oldHousenumber` | Literal | Alte Hausnummer | DE:ALTE_HAUSNUMMER
+`stabs-rico:ort` | Literal | Orte mit direktem Bezug zu einer Verzeichnungseinheit | DE:ORT
 `stabs-rico:owner1862` | Literal | Eigentümer 1862 | DE:EIGENTÜMER_1862
 `stabs-rico:person` | Literal | Personen mit direktem Bezug zu einer Verzeichnungseinheit | DE:PERSON
-`stabs-rico:ort` | Literal | Orte mit direktem Bezug zu einer Verzeichnungseinheit | DE:ORT
 
 ~~`rico:hasInstantiation`~~ | ~~URI~~ | ~~Bezug zur Instanz von `rico:Instantiation`, falls vorhanden~~ | -
 ~~`rico:hasProvenance`~~ | ~~Literal~~ | ~~Bezeichnung der Provenienzstelle~~ | ~~DE:AKTENBILDNER_PROVENIENZ_TEXT / ISAD(G): 3.2.1~~
