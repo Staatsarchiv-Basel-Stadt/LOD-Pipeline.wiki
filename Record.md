@@ -23,9 +23,6 @@ property | Datentyp | Inhalt | Quelle
 `rdfs:seeAlso` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rico:conditionsOfAccess` | Literal | Zugangsbestimmungen | DE:ZUGANGSBESTIMMUNGEN
 `rico:conditionsOfUse` | Literal | Benutzungsbedingungen | DE:ZUGAENGLICHKEIT_NM
-`rico:date` | Literal | Entstehungszeitraum | ISAD(G): 3.1.3
-`rico:hasBeginningDate` | Literal (`xsd:date`) | Beginn Entstehung | ISAD(G): 3.1.3
-`rico:hasEndDate` | Literal (`xsd:date`) | Ende Entstehung | ISAD(G): 3.1.3
 `rico:hasOrHadMainSubject` | URI | Thematische Beziehung zu `:Place` oder `Agent` | -
 `rico:hasRecordSetType` | URI | Verweis auf lokal verwendete Record Set-Typen (`stabs-rst`), entspricht den Verzeichnungsstufen des Staatsarchivs | DE:STUFE / ISAD(G): 3.1.4
 `rico:history` | Literal | Geschichte (des Bestands, Archivs, der Provenienzstelle, etc.) | DE:ARCHIVGESCHICHTE, DE:VERWALTUNGSGESCHICHTE_BIOGRAFI / ISAD(G): 3.2.2, 3.2.3

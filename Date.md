@@ -19,7 +19,7 @@ Klasse | Verwendung | Quelle
 property | Datentyp | Inhalt | Quelle 
 --- | --- | --- | --- 
 `rico:expressedDate` | Literal | Datumswert (Anzeigetext) | DE:ENTSTEHUNGSZEITRAUM
-`rico:isBeginningDateOf` | URI | Verweis zum zugehörigen Record | DE:ID_NR
+`rico:isBeginningDateOf` | URI | Verweis zum zugehörigen Anfangsdatum (Instanz) | `created_start`
 `rico:isDateAssociatedWith` | URI | Verweis zum zugehörigen Record | DE:ID_NR
-`rico:isEndDateOf` | URI | Verweis zum zugehörigen Record | DE:ID_NR
+`rico:isEndDateOf` | URI | Verweis zum zugehörigen Enddatum (Instanz) | `created_end`
 `rico:normalizedDateValue` | Literal (`xsd:date`) | Datumswert (ISO-8601) für präzises Start- und Enddatum | DE:ENTSTEHUNGSZEITRAUM_ENDE, DE:ENTSTEHUNGSZEITRAUM_BEGIN
