@@ -12,6 +12,7 @@ Klasse | Verwendung | Quelle
 --- | --- | ---
 `dcterms:BibliographicResource`  | für sämtliche bibliografischen Angaben zu Verzeichnungseinheiten | Datenelemente "Veröffentlichungen" und "Literatur zum Bestand insgesamt"
 `rico:RecordSet` | für sämtliche bibliografischen Angaben zu Verzeichnungseinheiten | Datenelemente "Veröffentlichungen" und "Literatur zum Bestand insgesamt"
+`rico:RecordResource` | explizit vergeben | -
 
 # Eigenschaften
 

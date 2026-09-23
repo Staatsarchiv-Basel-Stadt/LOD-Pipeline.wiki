@@ -10,7 +10,7 @@ https://ld.bs.ch/ais/Record/[id]
 
 Klasse | Verwendung | Quelle
 --- | --- | ---
-`rico:RecordResource` | Superklasse aller "Record-Ressourcen", keine explizite Verwendung | Sämtliche Verzeichnungseinheiten aus scopeArchiv
+`rico:RecordResource` | Superklasse aller "Record-Ressourcen", explizite Verwendung | Sämtliche Verzeichnungseinheiten aus scopeArchiv
 `rico:RecordSet` | als spezifische Klasse für alle "Record-Ressourcen", die ein Set beschreiben | Verzeichnungseinheiten der Verzeichnungsstufen "Archiv", "Abteilung", "Fonds", "Bestand", "Serie" und "Dossier"
 `rico:Record` | als spezifische Klasse für alle "Record-Ressourcen", die ein Dokument beschreiben | Verzeichnungseinheiten der Verzeichnungsstufe "Dokument"
 `rico:RecordPart` | keine Verwendung | -
@@ -23,19 +23,22 @@ property | Datentyp | Inhalt | Quelle
 `rdfs:seeAlso` | URL | Eintrag im öffentlichen Archivkatalog (DLS) | -
 `rico:conditionsOfAccess` | Literal | Zugangsbestimmungen | DE:ZUGANGSBESTIMMUNGEN
 `rico:conditionsOfUse` | Literal | Benutzungsbedingungen | DE:ZUGAENGLICHKEIT_NM
+`rico:hasExtent` | URI | Verweis auf verschiedende Instanzen von `rico:RecordResourceExtent`, siehe [RecordResourceExtent](RecordResourceExtent) | DE:ABSPIELDAUER, DE:LAUFMETER, DE:ANZAHL, DE:ANZAHL_DATEIEN, DE:DATENVOLUMEN_MB, DE:UMFANG_GESCHAETZT;
+`rico:hasOrHadAnalogueInstantiation` | URI | Verweis auf analoge [Instantiationen](Instantiation), beschränkt auf Film und Video | abgeleitet aus DE:FORMAT_VIDEO und DE:FORMAT_FILM
+`rico:hasOrHadDigitalInstantiation` | URI | Verweis auf digitale [Instantiationen](Instantiation) | File-Objects in Publikationspipeline
 `rico:hasOrHadMainSubject` | URI | Thematische Beziehung zu `:Place` oder `Agent` | -
 `rico:hasRecordSetType` | URI | Verweis auf lokal verwendete Record Set-Typen (`stabs-rst`), entspricht den Verzeichnungsstufen des Staatsarchivs | DE:STUFE / ISAD(G): 3.1.4
 `rico:history` | Literal | Geschichte (des Bestands, Archivs, der Provenienzstelle, etc.) | DE:ARCHIVGESCHICHTE, DE:VERWALTUNGSGESCHICHTE_BIOGRAFI / ISAD(G): 3.2.2, 3.2.3
 `rico:identifier` | Literal | Signatur | DE:SIGNATUR / ISAD(G): 3.1.1
 `rico:isAssociatedWithDate` | URI | Entstehungszeitraum | ISAD(G): 3.1.3
-`rico:isAssociatedWithRule` | URI | Verweis auf Regel (`rico:Rule`) | -
+`rico:isAssociatedWithRule` | URI | Verweis auf Regeln (`rico:Rule`), siehe [Rule](Rule) | -
 `rico:isDirectlyIncludedIn` | URI | Verweis auf direkt enthaltendens `:Record`, entspricht der übergeordneten Verzeichnungsstufe | DE:PARENT_ID / ISAD(G): 2.3, 3.1.4
 `rico:isOrWasSubjectOf` | URI | Record ist Thema von [bibliografischen Ressourcen](BibliographicResource) | -
 `rico:note` | Literal | Anmerkungen | DE:ANMERKUNGEN
 `rico:title` | Literal | Titel | DE:TITEL / ISAD(G): 3.1.2
-`rico:type` | Literal | Inhaltsart (Archivalienart) | DE:ARCHIVALIENART / ISAD(G): 3.1.5, 3.3.5 (?)
 `stabs-rico:contains` | Literal | Inhaltsbeschreibung bei allgemein gehaltenem Titel | DE:ENTHAELT / ISAD(G): 3.3.1
 `stabs-rico:content` | Literal | Kurze Beschreibung des Inhalts von Bildern, Plänen und AV-Medien  | DE:INHALT / ISAD(G): 3.3.1
+`stabs-rico:hasOrHadArchivalType` | URI | Verweis auf Archivalienarten des StABS (`https://ld.bs.ch/RiC/vocabularies/archivalTypes/`) | DE:ARCHIVALIENART
 `stabs-rico:houseNameBS` | Literal | Hausname Basel-Stadt | DE:HAUSNAME_BS
 `stabs-rico:includes` | Literal | Inhalte, die aufgrund des Titels nicht in dieser VE erwartet werden können | DE:DARIN / ISAD(G): 3.3.1
 `stabs-rico:oldHousenumber` | Literal | Alte Hausnummer | DE:ALTE_HAUSNUMMER
