@@ -51,7 +51,7 @@ The model is based on **Records in Context (RiC-O)**, an international standard 
 The published RDF data is available at:
 - **Named Graph**: `https://ld.bs.ch/graph/ais-metadata`
 - **Base URI**: `https://ld.bs.ch/ais/`
-- **SPARQL Endpoint**: (see DLS documentation)
+- **SPARQL Endpoint**: `https://ld.bs.ch/sparql`
 
 ## Legacy Documentation
 
