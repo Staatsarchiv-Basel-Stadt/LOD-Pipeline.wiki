@@ -80,24 +80,24 @@ The data model is organized around the following core RiC-O classes:
    - Represents individual archival items or aggregations
    - Can be specialized as `rico:Record`, `rico:RecordSet`, etc.
 
-2. **`rico:RecordSet`** - A set of records with a common provenance or function
+   1. **`rico:RecordSet`** - A set of records with a common provenance or function
    - Specialized types: Archiv, Abteilung, Fonds, Bestand, Serie, Dossier
 
-3. **`rico:Record`** - Individual record within a RecordSet
+   2. **`rico:Record`** - Individual record within a RecordSet
 
-4. **`rico:Agent`** - Entities (persons, organizations) associated with records
+2. **`rico:Agent`** - Entities (persons, organizations) associated with records
 
-5. **`rico:Place`** - Geographic locations
+3. **`rico:Place`** - Geographic locations
 
-6. **`rico:Date`** - Temporal information
+4. **`rico:Date`** - Temporal information
 
-7. **`rico:Instantiation`** - Physical or digital manifestations of records
+5. **`rico:Instantiation`** - Physical or digital manifestations of records
    - Digital: IIIF Manifests, File Collections
    - Analogue: Films, Videos, Audio recordings
 
-8. **`rico:Identifier`** - Unique identifiers for records
+6. **`rico:Identifier`** - Unique identifiers for records
 
-9. **`rico:Extent`** - Physical or logical extent measurements
+7. **`rico:Extent`** - Physical or logical extent measurements
 
 ### Hierarchical Relationships
 

@@ -146,7 +146,7 @@ This document provides detailed documentation for all classes used in the Staats
 
 ### stabs-rico:RecordHGB
 
-**Description**: A specialized record type for the Historical Ground Book (Historisches Grundbuch - HGB).
+**Description**: A specialized record type for the "Historisches Grundbuch" (HGB).
 
 **URI**: `https://ld.bs.ch/ontologies/StABS-RiC/RecordHGB`
 
